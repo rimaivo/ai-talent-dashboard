@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Talent Dashboard
 
 ## Deskripsi
@@ -21,3 +22,6 @@ Data diambil dari Supabase. Hasil menampilkan tabel, distribusi match rate, dan 
    Job Level
    Role Purpose
    Benchmark Employee IDs (misal: 312,335,175)
+=======
+# ai-talent-dashboard
+>>>>>>> 365f079a9c666692224891ae319172539d17330e
